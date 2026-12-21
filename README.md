@@ -1,4 +1,5 @@
-![Ali Raza Cover](./Images/White.jpg)
+![Ali Raza Cover](./Images/White2.jpg)
+
 <h3 align="center">Software Engineer | Systems & AI Specialist</h3>
 <p align="center">Whatever I do, I do with perfection. I take work ethics very seriously, love to lead people, help them achieve their goals, and consistently look for innovative ways to improve lives.</p>
 <h4 align="center"><ins>Open Source & Projects</ins></h4>
