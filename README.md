@@ -1,9 +1,53 @@
-![Ali Raza Cover](./Images/White2.jpg)
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Images/Dark.jpg"/>
+    <img src="./Images/White2.jpg" alt="Ali Raza Cover"/>
+</picture>
 
 <h3 align="center">Software Engineer | Systems & AI Specialist</h3>
 <p align="center">Whatever I do, I do with perfection. I take work ethics very seriously, love to lead people, help them achieve their goals, and consistently look for innovative ways to improve lives.</p>
-<h4 align="center"><ins>Open Source & Projects</ins></h4>
-<!-- <p align="center">A collection of tools and systems I've built for developers and real-world use cases.</p> -->
+<h4 align="center"><ins>Open Source Contributions</ins></h4>
+
+<div align="center">
+    <table>
+        <thead>
+            <tr>
+                <th align="center">Project</th>
+                <th align="center">Merged Fixes</th>
+                <th align="center">Stats</th>
+                <th align="center">My Work</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td align="center" width="190">
+                    <a href="https://github.com/morluto/rea">
+                        <img src="https://img.shields.io/badge/morluto%2Frea-8250df?style=for-the-badge&logo=github&logoColor=white" alt="morluto/rea"/>
+                    </a>
+                </td>
+                <td>
+                    <b>Reverse Engineering Tool for AI Agents</b><br/>
+                    <sub><a href="https://github.com/morluto/rea/pull/23595">DWARF</a>: read compile unit names and paths in unlinked ELF object files</sub><br/>
+                    <sub><a href="https://github.com/morluto/rea/pull/23574">RISC-V</a>: stop reporting fully resolved constructors as incomplete</sub><br/>
+                    <sub><a href="https://github.com/morluto/rea/pull/23400">Packet captures</a>: refuse images and other files read as one-packet captures</sub><br/>
+                    <sub><a href="https://github.com/morluto/rea/pull/8727">SQLite</a>: refuse one-byte files reported as valid, empty databases</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/github/stars/morluto/rea?style=flat-square&label=stars&color=0366d6" alt="stars"/><br/>
+                    <img src="https://img.shields.io/github/issues-search?query=repo%3Amorluto%2Frea%20is%3Apr%20is%3Amerged%20author%3AAli-Raza-Arain&style=flat-square&label=my%20merged%20PRs&color=28a745" alt="my merged pull requests"/>
+                </td>
+                <td align="center" width="235">
+                    <a href="https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3AAli-Raza-Arain">
+                        <img src="https://img.shields.io/badge/View_PRs-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="pull requests"/>
+                    </a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<h4 align="center"><ins>My Projects</ins></h4>
+
+<p align="center"><b>Packages</b></p>
 
 <div align="center">
     <table>
@@ -17,25 +61,29 @@
         </thead>
         <tbody>
             <tr>
-                <td align="center" width="160">
-                    <a href="https://www.npmjs.com/package/proj-track">
-                        <img src="https://img.shields.io/badge/proj--track-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="proj-track"/>
+                <td align="center" width="190">
+                    <a href="https://pypi.org/project/netbench-ci/">
+                        <img src="https://img.shields.io/badge/netbench--ci-3776ab?style=for-the-badge&logo=linux&logoColor=white" alt="netbench-ci"/>
                     </a>
                 </td>
                 <td>
-                    <b>Project Tracking & Task Organization</b><br/>
-                    <sub>Silently track every terminal command per project, auto-captured, filtered, and instantly replayable</sub>
+                    <b>Linux Network Performance Testing</b><br/>
+                    <sub>Catches performance regressions in XDP/eBPF programs with repeatable benchmarks and CI-friendly exit codes</sub>
                 </td>
-                <td align="center" width="200">
-                    <img src="https://img.shields.io/npm/v/proj-track?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
-                    <img src="https://img.shields.io/npm/dt/proj-track?style=flat-square&label=downloads&color=28a745" alt="downloads"/>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/pypi/v/netbench-ci?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
+                    <img src="https://img.shields.io/badge/Linux-XDP%2FeBPF-success?style=flat-square&logo=linux&logoColor=white" alt="Linux XDP/eBPF"/>
                 </td>
-                <td align="center" width="200">
-                    <code>npm i proj-track</code>
+                <td align="center" width="235">
+                    <code>pip install netbench-ci</code>
+                    <br/><br/>
+                    <a href="https://github.com/Ali-Raza-Arain/netbench-ci">
+                        <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
+                    </a>
                 </td>
             </tr>
             <tr>
-                <td align="center">
+                <td align="center" width="190">
                     <a href="https://www.npmjs.com/package/llm-spend-guard">
                         <img src="https://img.shields.io/badge/llm--spend--guard-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="llm-spend-guard"/>
                     </a>
@@ -44,16 +92,20 @@
                     <b>LLM Cost Monitoring & Budget Protection</b><br/>
                     <sub>Enforces real-time token budgets for OpenAI, Anthropic, and Gemini API calls</sub>
                 </td>
-                <td align="center">
+                <td align="center" width="150">
                     <img src="https://img.shields.io/npm/v/llm-spend-guard?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
                     <img src="https://img.shields.io/npm/dt/llm-spend-guard?style=flat-square&label=downloads&color=28a745" alt="downloads"/>
                 </td>
-                <td align="center">
+                <td align="center" width="235">
                     <code>npm i llm-spend-guard</code>
+                    <br/><br/>
+                    <a href="https://github.com/Ali-Raza-Arain/llm-spend-guard">
+                        <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
+                    </a>
                 </td>
             </tr>
             <tr>
-                <td align="center">
+                <td align="center" width="190">
                     <a href="https://www.npmjs.com/package/fetch-smartly">
                         <img src="https://img.shields.io/badge/fetch--smartly-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="fetch-smartly"/>
                     </a>
@@ -62,78 +114,59 @@
                     <b>Intelligent HTTP Client</b><br/>
                     <sub>Production-grade fetch wrapper that makes HTTP requests resilient, intelligent, and effortless</sub>
                 </td>
-                <td align="center">
+                <td align="center" width="150">
                     <img src="https://img.shields.io/npm/v/fetch-smartly?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
                     <img src="https://img.shields.io/npm/dt/fetch-smartly?style=flat-square&label=downloads&color=28a745" alt="downloads"/>
                 </td>
-                <td align="center">
+                <td align="center" width="235">
                     <code>npm i fetch-smartly</code>
-                </td>
-            </tr>
-            <tr>
-                <td align="center">
-                    <a href="https://npm-analytics-hub.vercel.app">
-                        <img src="https://img.shields.io/badge/npm--analytics--hub-564ee6?style=for-the-badge&logo=vercel&logoColor=white" alt="npm-analytics-hub"/>
-                    </a>
-                </td>
-                <td>
-                    <b>NPM Analytics Dashboard</b><br/>
-                    <sub>Visual analytics and insights for the NPM ecosystem, explore package trends, downloads, and more</sub>
-                </td>
-                <td align="center">
-                    <img src="https://img.shields.io/badge/status-live-00c853?style=flat-square" alt="status"/><br/>
-                    <img src="https://img.shields.io/badge/platform-web-4285F4?style=flat-square" alt="platform"/>
-                </td>
-                <td align="center">
-                    <a href="https://npm-analytics-hub.vercel.app">
-                        <img src="https://img.shields.io/badge/Visit_App-▸-0070f3?style=for-the-badge&logo=vercel&logoColor=white" alt="visit"/>
-                    </a>
-                </td>
-            </tr>
-            <tr>
-                <td align="center">
-                    <a href="https://github.com/Ali-Raza-Arain/next-saas-starter">
-                        <img src="https://img.shields.io/badge/next--saas-eb6b25?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="next-saas-starter"/>
-                    </a>
-                </td>
-                <td>
-                    <b>Production-Ready Next.js SaaS Boilerplate</b><br/>
-                    <sub>Modern SaaS starter with Auth.js, Stripe subscriptions, Prisma, email authentication, and RBAC built to launch products faster</sub>
-                </td>
-                <td align="center">
-                    <img src="https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/></br>
-                    <img src="https://img.shields.io/badge/Prisma-6.19-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/></br>
-                    <img src="https://img.shields.io/badge/Stripe-17.x-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
-                </td>
-                <td align="center">
-                    <a href="https://github.com/Ali-Raza-Arain/next-saas-starter">
+                    <br/><br/>
+                    <a href="https://github.com/Ali-Raza-Arain/fetch-smartly">
                         <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
                     </a>
                 </td>
             </tr>
             <tr>
-                <td align="center">
-                    <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
-                        <img src="https://img.shields.io/badge/claude--status--line-000000?style=for-the-badge&logo=github&logoColor=white" alt="claude-status-line"/>
+                <td align="center" width="190">
+                    <a href="https://www.npmjs.com/package/proj-track">
+                        <img src="https://img.shields.io/badge/proj--track-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="proj-track"/>
                     </a>
                 </td>
                 <td>
-                    <b>Claude Code Workflow Insights</b><br/>
-                    <sub>Config-driven status line studio for Claude Code with TUI customization and 40+ widgets</sub>
+                    <b>Project Tracking & Task Organization</b><br/>
+                    <sub>Silently track every terminal command per project, auto-captured, filtered, and instantly replayable</sub>
                 </td>
-                <td align="center">
-                    <img src="https://img.shields.io/badge/Linux-supported-success?style=flat-square&logo=linux" alt="linux"/><br/>
-                    <img src="https://img.shields.io/badge/macOS-supported-lightgrey?style=flat-square&logo=apple" alt="macos"/><br/>
-                    <img src="https://img.shields.io/badge/Windows-supported-blue?style=flat-square&logo=windows" alt="windows"/>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/npm/v/proj-track?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
+                    <img src="https://img.shields.io/npm/dt/proj-track?style=flat-square&label=downloads&color=28a745" alt="downloads"/>
                 </td>
-                <td align="center">
-                    <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
+                <td align="center" width="235">
+                    <code>npm i proj-track</code>
+                    <br/><br/>
+                    <a href="https://github.com/Ali-Raza-Arain/proj-track">
                         <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
                     </a>
                 </td>
             </tr>
+        </tbody>
+    </table>
+</div>
+
+<p align="center"><b>Apps & Tools</b></p>
+
+<div align="center">
+    <table>
+        <thead>
             <tr>
-                <td align="center">
+                <th align="center">Project</th>
+                <th align="center">About</th>
+                <th align="center">Stats</th>
+                <th align="center">Quick Start</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td align="center" width="190">
                     <a href="https://privacy-wa.vercel.app/">
                         <img src="https://img.shields.io/badge/whatsapp--privacy-25D366?style=for-the-badge&logo=googlechrome&logoColor=white" alt="whatsapp-privacy"/>
                     </a>
@@ -142,17 +175,79 @@
                     <b>Privacy Suite Extension for WhatsApp Web</b><br/>
                     <sub>Hide chats, blur messages, protect media previews, and add advanced privacy controls to WhatsApp Web</sub>
                 </td>
-                <td align="center">
+                <td align="center" width="150">
                    <img src="https://img.shields.io/badge/Chrome-Supported-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="chrome"/><br/>
                    <img src="https://img.shields.io/badge/Firefox-Supported-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="firefox"/>
                 </td>
-                <td align="center">
+                <td align="center" width="235">
                     <a href="https://chromewebstore.google.com/detail/whatsapp-web-advanced-pri/abkkhidbijmidajpnkaogonidchpoknh">
                         <img src="https://img.shields.io/badge/Add_to_Chrome-▸-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="chrome"/>
                     </a>
                     <br/>
                     <a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-suite-extension-for-wa/">
                         <img src="https://img.shields.io/badge/Add_to_Firefox-▸-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="firefox"/>
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td align="center" width="190">
+                    <a href="https://next-saas-starterr.vercel.app/">
+                        <img src="https://img.shields.io/badge/next--saas-eb6b25?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="next-saas-starter"/>
+                    </a>
+                </td>
+                <td>
+                    <b>Production-Ready Next.js SaaS Boilerplate</b><br/>
+                    <sub>Modern SaaS starter with Auth.js, Stripe subscriptions, Prisma, email authentication, and RBAC built to launch products faster</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/><br/>
+                    <img src="https://img.shields.io/badge/Prisma-6.19-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/><br/>
+                    <img src="https://img.shields.io/badge/Stripe-17.x-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
+                </td>
+                <td align="center" width="235">
+                    <a href="https://github.com/Ali-Raza-Arain/next-saas-starter">
+                        <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td align="center" width="190">
+                    <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
+                        <img src="https://img.shields.io/badge/claude--status--line-000000?style=for-the-badge&logo=github&logoColor=white" alt="claude-status-line"/>
+                    </a>
+                </td>
+                <td>
+                    <b>Claude Code Workflow Insights</b><br/>
+                    <sub>Config-driven status line studio for Claude Code with TUI customization and 40+ widgets</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/badge/Linux-supported-success?style=flat-square&logo=linux" alt="linux"/><br/>
+                    <img src="https://img.shields.io/badge/macOS-supported-lightgrey?style=flat-square&logo=apple" alt="macos"/><br/>
+                    <img src="https://img.shields.io/badge/Windows-supported-blue?style=flat-square&logo=windows" alt="windows"/>
+                </td>
+                <td align="center" width="235">
+                    <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
+                        <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td align="center" width="190">
+                    <a href="https://npm-analytics-hub.vercel.app">
+                        <img src="https://img.shields.io/badge/npm--analytics--hub-564ee6?style=for-the-badge&logo=vercel&logoColor=white" alt="npm-analytics-hub"/>
+                    </a>
+                </td>
+                <td>
+                    <b>NPM Analytics Dashboard</b><br/>
+                    <sub>Visual analytics and insights for the NPM ecosystem, explore package trends, downloads, and more</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/badge/status-live-00c853?style=flat-square" alt="status"/><br/>
+                    <img src="https://img.shields.io/badge/platform-web-4285F4?style=flat-square" alt="platform"/>
+                </td>
+                <td align="center" width="235">
+                    <a href="https://npm-analytics-hub.vercel.app">
+                        <img src="https://img.shields.io/badge/Visit_App-▸-0070f3?style=for-the-badge&logo=vercel&logoColor=white" alt="visit"/>
                     </a>
                 </td>
             </tr>
