@@ -48,7 +48,7 @@
                     </a>
                 </td>
                 <td>
-                    <b>Software Reverse Engineering Framework by the NSA</b><br/>
+                    <b>Software Reverse Engineering Framework by the NationalSecurityAgency</b><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10667">SquashFS</a>: stop adding extra zeros to files that end in a sparse block</sub><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10666">Ext2/Ext3</a>: read large files whose indirect blocks are stored past 2 GB</sub><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10665">Ext2/Ext3 symlinks</a>: open images that contain symlinks with long targets</sub>
