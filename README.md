@@ -41,6 +41,28 @@
                     </a>
                 </td>
             </tr>
+            <tr>
+                <td align="center" width="190">
+                    <a href="https://github.com/NationalSecurityAgency/ghidra">
+                        <img src="https://img.shields.io/badge/NSA%2Fghidra-8250df?style=for-the-badge&logo=github&logoColor=white" alt="NationalSecurityAgency/ghidra"/>
+                    </a>
+                </td>
+                <td>
+                    <b>Software Reverse Engineering Framework by the NSA</b><br/>
+                    <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10667">SquashFS</a>: stop adding extra zeros to files that end in a sparse block</sub><br/>
+                    <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10666">Ext2/Ext3</a>: read large files whose indirect blocks are stored past 2 GB</sub><br/>
+                    <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10665">Ext2/Ext3 symlinks</a>: open images that contain symlinks with long targets</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/github/stars/NationalSecurityAgency/ghidra?style=flat-square&label=stars&color=0366d6" alt="stars"/><br/>
+                    <img src="https://img.shields.io/github/issues-search?query=repo%3ANationalSecurityAgency%2Fghidra%20is%3Apr%20is%3Amerged%20author%3AAli-Raza-Arain&style=flat-square&label=my%20merged%20PRs&color=28a745" alt="my merged pull requests"/>
+                </td>
+                <td align="center" width="235">
+                    <a href="https://github.com/NationalSecurityAgency/ghidra/pulls?q=is%3Apr+is%3Amerged+author%3AAli-Raza-Arain">
+                        <img src="https://img.shields.io/badge/View_PRs-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="pull requests"/>
+                    </a>
+                </td>
+            </tr>
         </tbody>
     </table>
 </div>
