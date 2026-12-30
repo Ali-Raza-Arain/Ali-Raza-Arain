@@ -21,7 +21,7 @@
             <tr>
                 <td align="center" width="190">
                     <a href="https://github.com/morluto/rea">
-                        <img src="https://img.shields.io/badge/morluto%2Frea-8250df?style=for-the-badge&logo=github&logoColor=white" alt="morluto/rea"/>
+                        <img src="https://img.shields.io/badge/morluto%2Frea-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="morluto/rea"/>
                     </a>
                 </td>
                 <td>
@@ -44,7 +44,7 @@
             <tr>
                 <td align="center" width="190">
                     <a href="https://github.com/NationalSecurityAgency/ghidra">
-                        <img src="https://img.shields.io/badge/NSA%2Fghidra-8250df?style=for-the-badge&logo=github&logoColor=white" alt="NationalSecurityAgency/ghidra"/>
+                        <img src="https://img.shields.io/badge/NSA%2Fghidra-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="NationalSecurityAgency/ghidra"/>
                     </a>
                 </td>
                 <td>
