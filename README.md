@@ -257,7 +257,7 @@
             <tr>
                 <td align="center" width="190">
                     <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
-                        <img src="https://img.shields.io/badge/claude--status--line-000000?style=for-the-badge&logo=github&logoColor=white" alt="claude-status-line"/>
+                        <img src="https://img.shields.io/badge/claude--status--line-D97757?style=for-the-badge&logo=github&logoColor=white" alt="claude-status-line"/>
                     </a>
                 </td>
                 <td>
