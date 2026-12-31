@@ -1,5 +1,5 @@
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Images/Dark.jpg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./Images/Dark2.jpg"/>
     <img src="./Images/White2.jpg" alt="Ali Raza Cover"/>
 </picture>
 
@@ -48,7 +48,7 @@
                     </a>
                 </td>
                 <td>
-                    <b>Software Reverse Engineering Framework by the NationalSecurityAgency</b><br/>
+                    <b>Software Reverse Engineering Framework by the National Security Agency</b><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10667">SquashFS</a>: stop adding extra zeros to files that end in a sparse block</sub><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10666">Ext2/Ext3</a>: read large files whose indirect blocks are stored past 2 GB</sub><br/>
                     <sub><a href="https://github.com/NationalSecurityAgency/ghidra/pull/10665">Ext2/Ext3 symlinks</a>: open images that contain symlinks with long targets</sub>
@@ -267,7 +267,7 @@
                 <td align="center" width="150">
                     <img src="https://img.shields.io/badge/Linux-supported-success?style=flat-square&logo=linux" alt="linux"/><br/>
                     <img src="https://img.shields.io/badge/macOS-supported-lightgrey?style=flat-square&logo=apple" alt="macos"/><br/>
-                    <img src="https://img.shields.io/badge/Windows-supported-blue?style=flat-square&logo=windows" alt="windows"/>
+                    <img src="https://img.shields.io/badge/Windows-supported-blue?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8%2BPC9zdmc%2B" alt="windows"/>
                 </td>
                 <td align="center" width="235">
                     <a href="https://github.com/Ali-Raza-Arain/claude-status-line">
