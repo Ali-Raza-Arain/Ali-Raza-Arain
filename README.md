@@ -84,8 +84,30 @@
         <tbody>
             <tr>
                 <td align="center" width="190">
+                    <a href="https://pypi.org/project/projectfence/">
+                        <img src="https://img.shields.io/badge/projectfence-3776ab?style=for-the-badge&logo=pypi&logoColor=white" alt="projectfence"/>
+                    </a>
+                </td>
+                <td>
+                    <b>Protected Workspace for Claude Code</b><br/>
+                    <sub>Runs Claude Code on a protected copy of your project, keeps secret files out, and applies changes only after you approve them</sub>
+                </td>
+                <td align="center" width="150">
+                    <img src="https://img.shields.io/pypi/v/projectfence?style=flat-square&label=version&color=0366d6" alt="version"/><br/>
+                    <img src="https://img.shields.io/badge/Ubuntu-24.04-success?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu 24.04"/>
+                </td>
+                <td align="center" width="235">
+                    <code>pipx install projectfence</code>
+                    <br/><br/>
+                    <a href="https://github.com/Ali-Raza-Arain/projectFence">
+                        <img src="https://img.shields.io/badge/View_Repo-▸-181717?style=for-the-badge&logo=github&logoColor=white" alt="repo"/>
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td align="center" width="190">
                     <a href="https://pypi.org/project/netbench-ci/">
-                        <img src="https://img.shields.io/badge/netbench--ci-3776ab?style=for-the-badge&logo=linux&logoColor=white" alt="netbench-ci"/>
+                        <img src="https://img.shields.io/badge/netbench--ci-3776ab?style=for-the-badge&logo=pypi&logoColor=white" alt="netbench-ci"/>
                     </a>
                 </td>
                 <td>
@@ -190,7 +212,7 @@
             <tr>
                 <td align="center" width="190">
                     <a href="https://privacy-wa.vercel.app/">
-                        <img src="https://img.shields.io/badge/whatsapp--privacy-25D366?style=for-the-badge&logo=googlechrome&logoColor=white" alt="whatsapp-privacy"/>
+                        <img src="https://img.shields.io/badge/whatsapp--privacy-1DAA61?style=for-the-badge&logo=googlechrome&logoColor=white" alt="whatsapp-privacy"/>
                     </a>
                 </td>
                 <td>
